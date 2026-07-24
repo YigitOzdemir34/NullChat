@@ -11,12 +11,27 @@ A minimalist, serverless, decentralized P2P CLI messaging platform featuring End
 - **Asynchronous Architecture:** Built on Python's `asyncio` and `websockets`.
 - **Race-Condition Safe:** Concurrency-locked dual-role node handling.
 
-## ⚙️ Installation
+## ⚙️ Installation & Usage
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/NullChat.git](https://github.com/your-username/NullChat.git)
+   git clone https://github.com/YigitOzdemir34/NullChat.git
    cd NullChat
 
+2. **Run NullChat:**
+Windows: Simply double-click NullChat Launcher.bat (or run "NullChat Launcher.bat" in terminal).
+
+Manual / Cross Platform:
+1) **Install dependencies:**
+ ```bash
+ pip install -r requirements.txt
+
+2) **Start the node with parameters:**
+```bash
+python NullChat.py <MY_PORT> <PEER_IP> <PEER_PORT>
+
+Example:
+```bash
+python NullChat.py 8080 192.168.1.50 8081
 ---
 *Created in collaboration with Google Gemini.*
